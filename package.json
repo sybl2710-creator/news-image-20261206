@@ -1,0 +1,10 @@
+{
+  "name": "news-image-20261206",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sum up 6 December s world news in one image - The Global Ledger front page entry for make.fun bounty.",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
